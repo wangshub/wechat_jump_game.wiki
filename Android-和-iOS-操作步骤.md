@@ -14,6 +14,7 @@
         ```
     - 部分新机型可能需要再另外勾上**允许模拟点击**权限
     - 小米设备可能 USB 调试，还要打开底下的 USB 调试（安全）
+    - USB 可能要设置成 MTP 模式
 3. 如果你是 Android + Windows，请参考下面的配置：
     - 安装Python 3
     - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
