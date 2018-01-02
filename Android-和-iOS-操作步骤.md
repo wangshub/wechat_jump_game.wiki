@@ -7,11 +7,13 @@
 2. 如果你是 Android + macOS，请参考下面的配置：
     - 安装 Python 3
     - 使用 brew 进行安装 `brew cask install android-platform-tools`
-    - 安装完后插入安卓设备且安卓已打开 USB 调试模式（部分新机型可能需要再另外勾上**允许模拟点击**权限），终端输入 `adb devices` ，显示如下表明设备已连接
+    - 安装完后插入安卓设备且安卓已打开 USB 调试模式，终端输入 `adb devices` ，显示如下表明设备已连接
         ```
         List of devices attached
         6934dc33    device
         ```
+    - 部分新机型可能需要再另外勾上**允许模拟点击**权限
+    - 小米设备可能 USB 调试，还要打开底下的 USB 调试（安全）
 3. 如果你是 Android + Windows，请参考下面的配置：
     - 安装Python 3
     - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
