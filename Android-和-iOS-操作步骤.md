@@ -2,6 +2,7 @@
 
 ### 环境安装
 
+#### 配置 abd 到环境变量中
 1. Android 或 Android 模拟器使用 ADB 进行连接
     - [ADB](https://developer.android.com/studio/releases/platform-tools.html) 驱动，可以到[这里](https://adb.clockworkmod.com/)下载
 2. 如果你是 Android + macOS，请参考下面的配置：
@@ -23,11 +24,15 @@
     ```shell
     pip install -r requirements.txt
     ```
-5. 在 windows 环境中添加 ADB 调试路径的问题可以尝试把所有文件拷贝到 [Tool文件夹](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)下运行
-    1. 按住 shift + 右键 选择在该文件夹下打开命令窗口
-    2. 打开安卓手机的usb调试，并连接电脑，在终端输入 adb devices 进行测试，如果有连接设备号则表示成功
-    3. 打开微信小游戏，然后运行代码 `python wechat_jump_py3.py`，点击出现的图形起点和终点，棋子自动跳转
-    **注意**：这里使用的是不需要配置的 adb 方式，需要在该文件下操作，至于如何自动跳转，只需改变执行脚本即可，这里只做演示
+#### 免添加配置 adb 环境变量方式
+**注意**：如果你不想在 windows 下面配置 adb，也可以使用不需要配置的 adb 环境变量方式，但是需要在[Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)文件下操作，至于如何自动跳转，只需改变执行脚本即可，这里只做演示
+
+    1. 将代码 clone 到本地后尝试把所有代码文件拷贝到 [Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)下运行 python 脚本， 具体操作是
+    2. 按住 shift + 右键 选择在该文件夹下打开命令窗口
+    3. 打开安卓手机的 usb 调试，并连接电脑，在终端输入 `adb devices` 进行测试，如果有连接设备号则表示成功
+    4. 打开微信小游戏，点击**开始游戏**，然后运行代码 `python wechat_jump_py3.py`，点击出现的图形起点和终点，棋子自动跳转
+    
+
 
 
 ### 操作步骤
