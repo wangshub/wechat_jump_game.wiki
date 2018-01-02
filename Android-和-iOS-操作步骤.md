@@ -5,7 +5,7 @@
 1. Android 或 Android 模拟器使用 ADB 进行连接
     - [ADB](https://developer.android.com/studio/releases/platform-tools.html) 驱动，可以到[这里](https://adb.clockworkmod.com/)下载
 2. 如果你是 Android + macOS，请参考下面的配置：
-    - Python 3
+    - 安装Python 3
     - 使用 brew 进行安装 `brew cask install android-platform-tools`
     - 安装完后插入安卓设备且安卓已打开 USB 调试模式（部分新机型可能需要再另外勾上**允许模拟点击**权限），终端输入 `adb devices` ，显示如下表明设备已连接
         ```
@@ -13,7 +13,7 @@
         6934dc33    device
         ```
 3. 如果你是 Android + Windows，请参考下面的配置：
-    - Python 3
+    - 安装Python 3
     - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
     - 同 `Android` + macOS 测试连接
 
