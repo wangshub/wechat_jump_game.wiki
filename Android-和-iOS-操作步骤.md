@@ -16,7 +16,10 @@
     - 安装Python 3
     - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
     - 同 `Android` + macOS 测试连接
-
+4. 安装依赖文件
+    ```shell
+    pip install -r requirements.txt
+    ```
 ### 操作步骤
 
 1. 安卓手机打开 USB 调试，设置 > 开发者选项 > USB 调试
@@ -36,6 +39,10 @@
     - 使用真机调试 WDA，参考 iOS 真机如何安装 [WebDriverAgent · TesterHome](https://testerhome.com/topics/7220)
     - 安装 [openatx/facebook-wda](https://github.com/openatx/facebook-wda)
 
+- 安装依赖文件
+    ```shell
+    pip install -r requirements.txt
+    ```
 ### 操作步骤
 
 1. 运行安装好的 `WebDriverAgentRunner`
