@@ -20,7 +20,7 @@
     ```shell
     pip install -r requirements.txt
     ```
-5. 在windows环境中添加ADB调试路径的问题
+5. 在windows环境中添加ADB调试路径的问题可以尝试把所有文件拷贝到[Tool文件夹](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)下运行
     1. 按住 shift+右键 选择在该文件夹下打开命令窗口
     2. 打开安卓手机的usb调试，并连接电脑，在终端输入 adb devices进行测试，如果有连接设备号则表示成功
     3. 打开微信小游戏，然后运行代码 `python wechat_jump_py3.py`，点击出现的图形起点和终点，棋子自动跳转
