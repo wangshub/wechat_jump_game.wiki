@@ -2,7 +2,7 @@
 
 ### 环境安装
 
-#### 配置 abd 到环境变量中
+#### 配置 adb 到环境变量中
 1. Android 或 Android 模拟器使用 ADB 进行连接
     - [ADB](https://developer.android.com/studio/releases/platform-tools.html) 驱动，可以到[这里](https://adb.clockworkmod.com/)下载
 2. 如果你是 Android + macOS，请参考下面的配置：
