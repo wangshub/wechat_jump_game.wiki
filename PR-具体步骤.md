@@ -1,3 +1,4 @@
+## 发 PR
 写一下相对具体的步骤来帮助大家发 PR。
 
 首先我们约定了只改文档的 PR 和改代码的 PR。改文档的基于 master 操作，改代码的基于 dev 操作。
@@ -29,6 +30,16 @@ git push origin your-new-branch
 
 改文档的步骤类似，只是把上面的 dev 改成 master 操作就好。
 
-### ref
+## Review PR 和合 PR
+
+- 需要另外两个人 Review 并 Approve
+- 攒够除自己外两个 AP 之后发 PR 的人主动合并（没权限合并找有权限的人合并）
+- 合并的时候用 Squash and merge
+
+## dev to master
+
+- 当天的 dev 测试通过后第二天上午合并到 master
+
+## ref
 
 - [Commit message 和 Change log 编写指南 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2016/01/commit_message_change_log.html)
