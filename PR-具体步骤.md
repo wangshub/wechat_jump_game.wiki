@@ -23,7 +23,7 @@ git commit -m '做的事情'
 git push origin your-new-branch
 ```
 3. 发 PR，登录 https://github.com/<my-id>/wechat_jump_game 会有提示，按提示操作即可，从自己仓库的 your-new-branch 分支向主库的 dev 分支发 PR
-4. 中间遇到 PR 有问题需要改的，请重复本小节的 2 操作。当你修改了自己仓库的代码后，PR会自动更新，请不要重复提交PR
+4. 中间遇到 PR 有问题需要改的，请重复本小节的 2 操作，push 之后，原来的 PR 会自动更新，不用重复提交 PR
 
 ### 改文档
 
