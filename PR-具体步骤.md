@@ -12,13 +12,13 @@
 ```
 git fetch upstream    # fetch 一下
 git checkout upstream/dev    # checkout dev
-git checkout -b <your-new-branch>    # <your-new-branch> 是一个有意义的分支名，表示你这次要做的事情，如 add-mi5-config
+git checkout -b your-new-branch    # your-new-branch 是一个有意义的分支名，表示你这次要做的事情，如 add-mi5-config
 ```
 2. 修改你的代码并提交，然后 push 到自己的 origin
 ```
-git add <your-modified-files>
+git add your-modified-files
 git commit -m '做的事情'
-git push origin <your-new-branch>
+git push origin your-new-branch
 ```
-3. 发 PR，登录 https://github.com/<my-id>/wechat_jump_game 会有提示，按提示操作即可
+3. 发 PR，登录 https://github.com/<my-id>/wechat_jump_game 会有提示，按提示操作即可，从自己仓库的 your-new-branch 分支向主库的 dev 分支发 PR
 4. 中间遇到 PR 有问题需要改的，请重复本小节的 2 操作
