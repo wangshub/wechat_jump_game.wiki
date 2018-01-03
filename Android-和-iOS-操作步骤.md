@@ -1,12 +1,21 @@
 ## 一、安卓手机或模拟器操作步骤
 
-### 环境安装
+### 环境搭建
 
-#### 配置 adb 到环境变量中
+### 方法1. Windows 免添加配置 adb 环境变量方式
+
+**注意**：如果你不想在 windows 下面配置 adb，也可以使用不需要配置的 adb 环境变量方式，但是需要在[Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)文件下操作，至于如何自动跳转，只需改变执行脚本即可，这里只做演示
+ 1. 将代码 clone 到本地后尝试把所有代码文件拷贝到 [Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)文件夹下
+ 2. 在adb文件下操作：按住 shift + 右键 选择在该文件夹下打开命令窗口
+ 3. 打开安卓手机的 usb 调试，并连接电脑，在终端输入 `adb devices` 进行测试，如果有连接设备号则表示成功
+ 4. 打开微信小游戏，点击**开始游戏**，然后运行代码 `python wechat_jump_py3.py`，点击出现的图形起点和终点，棋子自动跳转
+    
+
+### 方法2. 手动配置 adb 到环境变量中
 1. Android 或 Android 模拟器使用 ADB 进行连接
     - [ADB](https://developer.android.com/studio/releases/platform-tools.html) 驱动，可以到[这里](https://adb.clockworkmod.com/)下载
 2. 如果你是 Android + macOS，请参考下面的配置：
-    - 安装 Python 3
+    - 安装 Python 2.7/3
     - 使用 brew 进行安装 `brew cask install android-platform-tools`
     - 安装完后插入安卓设备且安卓已打开 USB 调试模式，终端输入 `adb devices` ，显示如下表明设备已连接
         ```
@@ -17,23 +26,13 @@
     - 小米设备除了 USB 调试，还要打开底下的 USB 调试（安全）
     - USB 可能要设置成 MTP 模式
 3. 如果你是 Android + Windows，请参考下面的配置：
-    - 安装Python 3
+    - 安装Python 2.7/3
     - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
     - 同 Android + macOS 测试连接
 4. 安装依赖文件
     ```shell
     pip install -r requirements.txt
     ```
-#### 免添加配置 adb 环境变量方式
-
-**注意**：如果你不想在 windows 下面配置 adb，也可以使用不需要配置的 adb 环境变量方式，但是需要在[Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)文件下操作，至于如何自动跳转，只需改变执行脚本即可，这里只做演示
- 1. 将代码 clone 到本地后尝试把所有代码文件拷贝到 [Tool/adb](https://github.com/wangshub/wechat_jump_game/tree/master/Tools/adb)下运行 python 脚本， 具体操作是
- 2. 按住 shift + 右键 选择在该文件夹下打开命令窗口
- 3. 打开安卓手机的 usb 调试，并连接电脑，在终端输入 `adb devices` 进行测试，如果有连接设备号则表示成功
- 4. 打开微信小游戏，点击**开始游戏**，然后运行代码 `python wechat_jump_py3.py`，点击出现的图形起点和终点，棋子自动跳转
-    
-
-
 
 ### 操作步骤
 
