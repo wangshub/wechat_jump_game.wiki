@@ -27,7 +27,7 @@
     - USB 可能要设置成 MTP 模式
 3. 如果你是 Android + Windows，请参考下面的配置：
     - 安装Python 2.7/3
-    - 安装 [ADB](https://adb.clockworkmod.com/) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
+    - 安装 [ADB](https://developer.android.com/studio/releases/platform-tools.html) 后，请在**环境变量**里将 adb 的安装路径保存到 PATH 变量里，确保 `adb` 命令可以被识别到
     - 同 Android + macOS 测试连接
 4. 安装依赖文件
     ```shell
