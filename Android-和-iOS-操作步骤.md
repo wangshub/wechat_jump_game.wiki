@@ -47,10 +47,12 @@
 
 ## 二、iOS 手机操作步骤
 
+> 可参考：[@神经嘻嘻兮兮：图文介绍iphone + macOS配置及操作](https://www.jianshu.com/p/ff973a5910ae)
+
 ### 环境安装
 
 - 如果你是 iOS + macOS，请参考下面的配置
-    - 使用真机调试 WDA，参考 iOS 真机如何安装 [WebDriverAgent · TesterHome](https://testerhome.com/topics/7220)
+    - 使用真机调试 WDA，参考 iOS 真机如何安装 [WebDriverAgent · TesterHome](https://testerhome.com/topics/7220) 
     - 安装 [openatx/facebook-wda](https://github.com/openatx/facebook-wda)
 
 - 安装依赖文件
